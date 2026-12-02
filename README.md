@@ -234,7 +234,7 @@ alt="Mohamed Sukri profile views">
 <h3 align="center">🌐 Developer Portfolio</h3>
 <p align="center">My personal developer portfolio showcasing my projects, technical skills, development experience and achievements.</p>
 <p align="center">
-<a href="https://sukry-portfolio-qoah.vercel.app/">
+<a href="https://sukri.tech/">
 <img src="https://img.shields.io/badge/Visit_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit developer portfolio">
 </a>
 <a href="https://github.com/mhdshukry">
@@ -313,10 +313,10 @@ alt="Developer quote">
 ## 📫 Connect With Me
 
 <p align="center">
-<a href="https://sukry-portfolio-qoah.vercel.app/">
+<a href="https://sukri.tech/">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
 </a>
-<a href="https://linkedin.com/in/mohamed-shukry-651469265/">
+<a href="https://www.linkedin.com/in/mohamed-sukri-651469265">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
 <a href="https://twitter.com/mhmdshukry">
