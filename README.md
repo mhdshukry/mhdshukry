@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Mohamed Sukri</h1>
 
 <h3 align="center">
-B.ICT (Hons.) Undergraduate | Software Engineer | Full-Stack Developer
+B.ICT (Hons.) | Software Engineer | Full-Stack Developer
 </h3>
 
 <p align="center">
