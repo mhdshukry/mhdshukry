@@ -28,7 +28,7 @@ alt="Mohamed Sukri profile views">
 
 ## 👨‍💻 About Me
 
-- 🎓 Undergraduate in **Bachelor of Information and Communication Technology – B.ICT (Hons.)** at the **University of Ruhuna**
+- 🎓 Graduate in **Bachelor of Information and Communication Technology – B.ICT (Hons.)** at the **University of Ruhuna**
 - 💻 Passionate about **Full-Stack Web Development** and modern software technologies
 - 🌱 Currently learning **Go (Golang)** and **Amazon Web Services**
 - 🚀 Building scalable web applications, mobile applications and business management systems
